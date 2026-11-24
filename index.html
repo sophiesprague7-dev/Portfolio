@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Condiment&family=Jim+Nightshade&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="home">
+      <nav>
+        <h1 class="logo">Welcome to My Portfolio</h1>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact-form">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hero">
+        <img src="" alt="Hero Image" width="150" height="150" />
+        <div class="hero-text">
+          <h2>Hi, <span class="developer.name">I'm Sophie Sprague</span></h2>
+          <p>
+            Welcome to my portfolio! I'm a front-end developer passionate about
+            creating engaging and user-friendly websites.
+          </p>
+        </div>
+      </div>
+    </header>
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        <em>To code or not to code, that is the modern day question!</em><br />
+        What started out as a love for simulator games and taking apart old
+        computers has turned into a journey into becoming a front-end
+        developer.<br />
+        One night, I was explaining to my fiancé how I wanted to learn to code,
+        and he simply said, <strong>"Go for it!"</strong><br />
+        So I did! After putting our beautiful baby to bed, I went online and
+        started learning to code. I found a website that taught me the basics,
+        and I was hooked.<br />
+        I've been learning ever since, and I'm excited to see where this journey
+        takes me.
+      </p>
+    </section>
+    <section id="projects" class="section">
+      <h2>My Projects</h2>
+      <div class="project-list">
+        <div class="project-card">
+          <div class="project">
+            <h3>Rock Paper Scissors</h3>
+            <p>
+              A fun and interactive implementation of the classic game built
+              with HTML, CSS, and JavaScript.
+            </p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project">
+            <h3>Weather App</h3>
+            <p>
+              A weather application that fetches real-time weather data from an
+              API and displays it in a user-friendly interface.
+            </p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project">
+            <h3>History site</h3>
+            <p>A small passion site on the planagent kings of england</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project">
+            <h3>wedding website</h3>
+            <p>An ongoing wedding website for my upcoming nuptials.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact-form" class="section">
+      <h2>Contact Me</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+    <button id="top-btn" title="Back to Top">Back to Top</button>
+    <footer>
+      <p>&copy; 2026 Sophie Sprague. All rights reserved.</p>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
