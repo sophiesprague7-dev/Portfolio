@@ -31,6 +31,8 @@ document
       msg.style.color = "green";
     } else msg.textContent = "please fill in fields";
     msg.style.color = "black";
-    sumitForm(name, email, message);
+    alert("Form submitted successfully!");
+    event.target.reset();
+
     console.log({ name, email, message: msg.textContent });
   });
