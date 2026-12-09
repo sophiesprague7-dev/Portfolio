@@ -30,7 +30,7 @@ document
       msg.textContent = "thank you for your message";
       msg.style.color = "green";
     } else msg.textContent = "please fill in fields";
-    msg.style.color = "red";
-
+    msg.style.color = "black";
+    sumitForm(name, email, message);
     console.log({ name, email, message: msg.textContent });
   });
